@@ -1,0 +1,1357 @@
+[
+  {
+    "id": "b6c1e127-1db9-4c6e-bc5c-5b5c1f2e5c3a",
+    "breedName": "Border Collie",
+    "group": "Herding",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Border Collies are generally excellent with children, especially when properly socialized. They're protective and gentle, though their herding instincts may cause them to 'herd' young children by nipping at heels."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "They typically get along well with other dogs and pets, though their strong herding drive may cause them to chase cats or smaller animals. Early socialization is key."
+      },
+      {
+        "trait": "cautiousWithStrangers",
+        "explanation": "Border Collies are naturally reserved with strangers but not aggressive. They're observant and will assess new people before warming up to them."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Border Collies are extremely high-energy dogs that need 2-3 hours of vigorous exercise daily. They excel at activities like agility, frisbee, and herding work."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Needs intensive daily exercise including running, fetch, and mental stimulation to stay healthy and happy."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "Considered one of the most intelligent and trainable breeds, Border Collies learn commands quickly and excel at complex tasks. They respond best to positive reinforcement and mental challenges."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Their double coat requires regular brushing 2-3 times per week, with daily brushing during shedding seasons. They're relatively clean dogs that don't need frequent baths."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Border Collies will bark to alert or when excited, but they're not excessive barkers. They can be trained to control their barking with consistent training."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "They shed year-round with heavier shedding during seasonal changes. Regular brushing helps manage the shedding significantly."
+      },
+      {
+        "trait": "fairForApartments",
+        "explanation": "While possible in apartments, Border Collies are better suited for homes with yards. They need extensive daily exercise and mental stimulation to prevent destructive behavior in small spaces."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "They make excellent watchdogs due to their alertness and loyalty, though they're more likely to alert than attack. Their intelligence makes them good at distinguishing real threats."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Their thick double coat provides good protection against cold weather. They enjoy cooler temperatures and can work comfortably in cold conditions."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Border Collies can struggle in very hot weather due to their thick coat and high energy levels. They need shade, water, and exercise during cooler parts of the day in hot climates."
+      },
+      {
+        "trait": "highAllergenic",
+        "explanation": "Sheds heavily and produces dander; not recommended for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "15-20 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Clicker training",
+        "Mental challenges"
+      ],
+      "commonChallenges": [
+        "Can get bored easily",
+        "May try to herd family members",
+        "Needs constant mental stimulation"
+      ],
+      "specialConsiderations": "Border Collies require mental stimulation along with training. They excel when given a 'job' to do and can become destructive without proper mental engagement.",
+      "breedSpecificTips": [
+        "Use their herding instincts positively in training",
+        "Provide job-like tasks and puzzles",
+        "Incorporate agility or herding exercises",
+        "Channel their intelligence into complex commands"
+      ]
+    },
+    "matchTerms": [
+      "border collie",
+      "bc",
+      "border collies"
+    ]
+  },
+  {
+    "id": "b6f2e456-7a6e-437a-8c5b-13d8a4f5e7ad",
+    "breedName": "Golden Retriever",
+    "group": "Sporting",
+    "size": "large",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Golden Retrievers are famously gentle and patient with children, making them top family dogs."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "They are friendly with other dogs and pets, especially with early socialization."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Goldens are extremely social and affectionate with new people."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "They require lots of daily exercise, especially as young adults."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Needs vigorous daily exercise including walks, play, and mental activities to remain balanced."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "Their eagerness to please and intelligence makes training straightforward."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Their thick coats need regular brushing and occasional baths."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Goldens will bark to alert but are not excessive barkers."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Their coat provides good insulation for cool weather."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "They can overheat in very hot weather and need shade and water."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "They shed year-round, especially in spring and fall."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "They will alert to strangers but are usually too friendly to be true guard dogs."
+      },
+      {
+        "trait": "highAllergenic",
+        "explanation": "Sheds heavily and produces dander; not recommended for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Retrieving games",
+        "Social training"
+      ],
+      "commonChallenges": [
+        "Can be excitable",
+        "May chew if bored"
+      ],
+      "specialConsiderations": "Focus on recall and calm behavior, as Goldens can be exuberant.",
+      "breedSpecificTips": [
+        "Incorporate retrieving into training",
+        "Reward-based methods work best"
+      ]
+    },
+    "matchTerms": [
+      "golden retriever",
+      "golden",
+      "goldies",
+      "golden retrievers"
+    ]
+  },
+  {
+    "id": "a1e3f2c9-8bde-4d1e-b9c4-6e9cb972b71c",
+    "breedName": "Dachshund",
+    "group": "Hound",
+    "size": "small",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Dachshunds are loyal and can be good with gentle children, but supervision is recommended."
+      },
+      {
+        "trait": "fairWithOtherPets",
+        "explanation": "They may be territorial but can get along with other pets if socialized early."
+      },
+      {
+        "trait": "reservedWithStrangers",
+        "explanation": "Often wary of strangers and may bark at new people."
+      },
+      {
+        "trait": "moderateEnergy",
+        "explanation": "They enjoy playtime and short walks but don't need as much exercise as big breeds."
+      },
+      {
+        "trait": "moderateExercise",
+        "explanation": "Requires moderate daily walks and playtime to stay healthy and happy."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Can be a bit stubborn, so patience and consistency are key."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Smooth-coats need little grooming, long-haired varieties need more."
+      },
+      {
+        "trait": "frequentBarker",
+        "explanation": "They often bark at noises, strangers, or when bored."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Smaller size and short legs mean they get cold easily."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can tolerate warm weather but need shade and water."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds moderately year-round."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Alert and fearless, they will act as watchdogs despite their size."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "5-10 minutes",
+      "bestMethods": [
+        "Short sessions",
+        "Positive rewards"
+      ],
+      "commonChallenges": [
+        "Can be stubborn",
+        "May dig or chase small animals"
+      ],
+      "specialConsiderations": "Handle gently and avoid activities that stress their backs.",
+      "breedSpecificTips": [
+        "Keep training sessions fun",
+        "Discourage jumping off furniture"
+      ]
+    },
+    "matchTerms": [
+      "dachshund",
+      "doxie",
+      "wiener dog",
+      "wiener dogs"
+    ]
+  },
+  {
+    "id": "c2fa8e84-c38f-4e8b-9f2e-2e9e3f4940d2",
+    "breedName": "Siberian Husky",
+    "group": "Working",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Siberian Huskies are playful and very good with children when properly socialized."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "They are friendly with other dogs but have a high prey drive, so supervision with small animals is needed."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Huskies are outgoing and usually friendly toward strangers."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "They are extremely energetic and need vigorous exercise daily."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Requires long walks, runs, and daily mental stimulation to expend high energy."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Intelligent but independent; requires consistent, positive training."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Their thick coat needs weekly brushing and daily during heavy shedding."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Tend to howl rather than bark; not excessive barkers."
+      },
+      {
+        "trait": "heavyShedding",
+        "explanation": "Blows coat twice a year; heavy seasonal shedding."
+      },
+      {
+        "trait": "fairForApartments",
+        "explanation": "Can adapt to apartments if exercised well, but prefers space to run."
+      },
+      {
+        "trait": "poorGuardDog",
+        "explanation": "Friendly nature makes them poor guard dogs despite alertness."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Bred for cold climates; very tolerant of low temperatures."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can overheat in hot weather; needs shade and water."
+      },
+      {
+        "trait": "highAllergenic",
+        "explanation": "Sheds heavily and produces dander; not recommended for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-20 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Short, engaging sessions",
+        "Harness their energy into tasks"
+      ],
+      "commonChallenges": [
+        "Can be stubborn",
+        "Escape artists",
+        "May chase small animals"
+      ],
+      "specialConsiderations": "Early socialization and strong recall training are essential. Secure fencing required.",
+      "breedSpecificTips": [
+        "Channel energy into pulling or agility sports",
+        "Supervise off-leash"
+      ]
+    },
+    "matchTerms": [
+      "siberian husky",
+      "husky",
+      "huskies",
+      "sled dog",
+      "arctic dog"
+    ]
+  },
+  {
+    "id": "e04a8d2b-afe8-4a7c-928b-7997c18d6781",
+    "breedName": "Chihuahua",
+    "group": "Toy",
+    "size": "toy",
+    "traits": [
+      {
+        "trait": "fairWithChildren",
+        "explanation": "Best with older, gentle children; can be nippy if handled roughly."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally gets along with other Chihuahuas but may be bossy with larger dogs."
+      },
+      {
+        "trait": "reservedWithStrangers",
+        "explanation": "Wary of strangers, often barks at new people."
+      },
+      {
+        "trait": "moderateEnergy",
+        "explanation": "Playful and active, but satisfied with indoor games and short walks."
+      },
+      {
+        "trait": "lowExercise",
+        "explanation": "Requires minimal exercise—short walks and playtime are usually enough."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "Intelligent and learns quickly with gentle, positive methods."
+      },
+      {
+        "trait": "lowGrooming",
+        "explanation": "Short coats need occasional brushing; long coats need more."
+      },
+      {
+        "trait": "frequentBarker",
+        "explanation": "Tends to bark at noises and strangers."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Gets cold easily and may need sweaters in winter."
+      },
+      {
+        "trait": "goodHeatTolerance",
+        "explanation": "Handles heat well but always provide water and shade."
+      },
+      {
+        "trait": "lowShedding",
+        "explanation": "Minimal shedding year-round."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Excellent watchdogs due to alertness, but not a deterrent to intruders."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "5-10 minutes",
+      "bestMethods": [
+        "Short, positive sessions",
+        "Gentle handling"
+      ],
+      "commonChallenges": [
+        "Can be stubborn",
+        "May bark excessively"
+      ],
+      "specialConsiderations": "Protect from rough play and cold environments.",
+      "breedSpecificTips": [
+        "Early socialization reduces nervousness"
+      ]
+    },
+    "matchTerms": [
+      "chihuahua",
+      "chi",
+      "chihuahuas",
+      "chihuahita"
+    ]
+  },
+  {
+    "id": "2d3a6b21-d8bf-4159-98d8-c9a108c8c4c7",
+    "breedName": "Poodle",
+    "group": "Non-Sporting",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Poodles are playful and gentle, making them excellent family dogs."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally sociable with other pets and dogs."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Usually outgoing and welcoming to new people."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Energetic, needs daily exercise and mental stimulation."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Needs daily vigorous exercise and mental challenges to stay content."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "Highly intelligent and eager to please; excels in training."
+      },
+      {
+        "trait": "highGrooming",
+        "explanation": "Requires frequent brushing and regular professional grooming."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Will bark to alert, but can be trained to minimize barking."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Curly coat offers some cold protection."
+      },
+      {
+        "trait": "goodHeatTolerance",
+        "explanation": "Generally tolerates heat well when groomed appropriately."
+      },
+      {
+        "trait": "lowShedding",
+        "explanation": "Very low shedding, often considered hypoallergenic."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Alert and responsive, though friendly."
+      },
+      {
+        "trait": "hypoallergenic",
+        "explanation": "Very low shedding and dander; often suitable for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Games and puzzles"
+      ],
+      "commonChallenges": [
+        "May become bored if not challenged"
+      ],
+      "specialConsiderations": "Regular grooming and variety in training keep poodles happy and healthy.",
+      "breedSpecificTips": [
+        "Incorporate brain games in training",
+        "Keep grooming routine consistent"
+      ]
+    },
+    "matchTerms": [
+      "poodle",
+      "standard poodle",
+      "miniature poodle",
+      "toy poodle",
+      "poodles"
+    ]
+  },
+  {
+    "id": "f857aeee-f2e2-4a25-82c0-5e0e9f26b4e2",
+    "breedName": "Bernese Mountain Dog",
+    "group": "Working",
+    "size": "large",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Bernese Mountain Dogs are calm, gentle, and affectionate with children."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally good with other pets when socialized early."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Tends to be friendly and approachable with strangers."
+      },
+      {
+        "trait": "moderateEnergy",
+        "explanation": "Enjoys daily walks and play but not overly energetic."
+      },
+      {
+        "trait": "moderateExercise",
+        "explanation": "Needs daily moderate exercise like walks and playtime to maintain health."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Eager to please but can be a bit stubborn sometimes."
+      },
+      {
+        "trait": "highGrooming",
+        "explanation": "Long coat needs regular brushing and extra grooming during shedding."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Will bark to alert, not excessive."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Thrives in cold climates due to thick double coat."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Sensitive to heat; exercise only during cooler times."
+      },
+      {
+        "trait": "heavyShedding",
+        "explanation": "Sheds heavily, especially in spring and fall."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Protective and loyal, makes a good watchdog."
+      },
+      {
+        "trait": "highAllergenic",
+        "explanation": "Sheds heavily and produces dander; not recommended for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Short, fun sessions"
+      ],
+      "commonChallenges": [
+        "Can be slow to mature",
+        "Sensitive to harsh training"
+      ],
+      "specialConsiderations": "Take care in hot weather. Socialize early for confidence.",
+      "breedSpecificTips": [
+        "Start training and socialization early",
+        "Watch for joint issues in large breeds"
+      ]
+    },
+    "matchTerms": [
+      "bernese mountain dog",
+      "berner",
+      "bernese",
+      "bernese mountain dogs"
+    ]
+  },
+  {
+    "id": "7e8d69f3-71e2-41e7-9b89-00cf2159dfe7",
+    "breedName": "Beagle",
+    "group": "Hound",
+    "size": "small",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Beagles are gentle and friendly, making them excellent with children."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Usually sociable with other dogs and pets."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Outgoing and welcoming to new people."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Energetic, requires plenty of exercise and play."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Needs frequent, vigorous exercise including walks and playtime to channel energy."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Can be independent and easily distracted by scents; requires patience."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Short coat is easy to maintain but sheds year-round."
+      },
+      {
+        "trait": "frequentBarker",
+        "explanation": "Tends to bay and bark often, especially when bored."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Tolerates cold moderately well with their short coat."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can overheat if exercised in hot weather."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds moderately all year."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Will alert to strangers, but generally friendly."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Scent games"
+      ],
+      "commonChallenges": [
+        "Easily distracted by scents",
+        "Can be stubborn"
+      ],
+      "specialConsiderations": "Secure your yard; beagles are escape artists when following a scent.",
+      "breedSpecificTips": [
+        "Use scent-based rewards",
+        "Keep sessions interesting"
+      ]
+    },
+    "matchTerms": [
+      "beagle",
+      "beagles",
+      "english beagle",
+      "pocket beagle"
+    ]
+  },
+  {
+    "id": "84a1b2e9-3c21-4f4f-bf30-7a62d774b929",
+    "breedName": "Jack Russell Terrier",
+    "group": "Terrier",
+    "size": "small",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Jack Russells are energetic and playful with children, best with older kids."
+      },
+      {
+        "trait": "fairWithOtherPets",
+        "explanation": "May chase smaller pets due to strong prey drive. Early socialization helps."
+      },
+      {
+        "trait": "reservedWithStrangers",
+        "explanation": "Wary of strangers, often reserved or barky."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Extremely energetic, needs lots of play and exercise."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Requires high levels of physical activity daily to manage energy."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Very intelligent but independent and stubborn; needs consistent training."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Short, dense coat needs occasional brushing."
+      },
+      {
+        "trait": "frequentBarker",
+        "explanation": "Alert and vocal, often barks at movement or noises."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Tolerates cool weather but not extremes."
+      },
+      {
+        "trait": "goodHeatTolerance",
+        "explanation": "Generally does well in warm climates with shade and water."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds moderately throughout the year."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Alert, makes a good watchdog for their size."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Consistent rules",
+        "Positive reinforcement",
+        "Agility training"
+      ],
+      "commonChallenges": [
+        "Can become bored easily",
+        "May be destructive if under-stimulated"
+      ],
+      "specialConsiderations": "Needs an active family and secure yard.",
+      "breedSpecificTips": [
+        "Channel their energy into sports or games",
+        "Teach impulse control early"
+      ]
+    },
+    "matchTerms": [
+      "jack russell terrier",
+      "jack russell",
+      "jrt",
+      "parson russell terrier"
+    ]
+  },
+  {
+    "id": "e9c3b7e1-1b12-442d-9df2-5bbdcb9c5e01",
+    "breedName": "Karakachan Dog",
+    "group": "Working",
+    "size": "large",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Protective and loyal with family and children, cautious with strangers."
+      },
+      {
+        "trait": "fairWithOtherPets",
+        "explanation": "Can be wary or dominant with unfamiliar dogs, best with early socialization."
+      },
+      {
+        "trait": "reservedWithStrangers",
+        "explanation": "Very reserved and watchful; strong guardian instincts."
+      },
+      {
+        "trait": "moderateEnergy",
+        "explanation": "Active outdoors, but calm and steady indoors."
+      },
+      {
+        "trait": "moderateExercise",
+        "explanation": "Needs moderate daily exercise with outdoor activity and play."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Independent and strong-willed; needs confident, consistent training."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Thick double coat needs weekly brushing."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Will bark to alert; not typically excessive."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Well-adapted to harsh weather and cold climates."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can overheat in hot weather; needs water and shade."
+      },
+      {
+        "trait": "heavyShedding",
+        "explanation": "Sheds heavily, especially in spring and fall."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Excellent livestock and property guardian."
+      },
+      {
+        "trait": "highAllergenic",
+        "explanation": "Sheds heavily and produces dander; not recommended for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Firm leadership",
+        "Consistent rules",
+        "Positive reinforcement"
+      ],
+      "commonChallenges": [
+        "Stubbornness",
+        "May challenge authority",
+        "Needs socialization"
+      ],
+      "specialConsiderations": "Best with experienced handlers. Provide a job or purpose.",
+      "breedSpecificTips": [
+        "Early obedience and socialization are critical"
+      ]
+    },
+    "matchTerms": [
+      "karakachan",
+      "karakachan dog",
+      "bulgarian shepherd",
+      "bulgarian karakachan"
+    ]
+  },
+  {
+    "id": "8bfe908a-eee7-4050-b2e7-74079e7a61b5",
+    "breedName": "Balgarsko Gonche",
+    "group": "Hound",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Friendly and tolerant with family and children."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally sociable with other dogs; may chase smaller animals due to hunting instincts."
+      },
+      {
+        "trait": "reservedWithStrangers",
+        "explanation": "Wary of strangers, but rarely aggressive."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Active and energetic, requires plenty of exercise."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Needs daily high levels of exercise to manage energy and maintain health."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Intelligent but independent, requires patient training."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Short coat, easy to maintain."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Will bark and bay when excited or on a trail."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Can tolerate cooler climates with shelter."
+      },
+      {
+        "trait": "goodHeatTolerance",
+        "explanation": "Well-adapted to warm weather."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds moderately year-round."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Alert and vocal, will warn of visitors."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Reward-based methods",
+        "Patience",
+        "Tracking games"
+      ],
+      "commonChallenges": [
+        "Can be distracted by scents",
+        "May roam if unsupervised"
+      ],
+      "specialConsiderations": "Needs a lot of activity and secure fencing.",
+      "breedSpecificTips": [
+        "Channel hunting instincts into tracking activities"
+      ]
+    },
+    "matchTerms": [
+      "balgarsko gonche",
+      "bulgarian hound",
+      "gonche"
+    ]
+  },
+  {
+    "id": "e6a6a1e9-5dbb-4c3a-976e-8e1ef468bebc",
+    "breedName": "Bulgarski Barak",
+    "group": "Hound",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Friendly and playful; does well with children when socialized."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Sociable with other dogs; prey drive for small animals possible."
+      },
+      {
+        "trait": "reservedWithStrangers",
+        "explanation": "Reserved and watchful around strangers."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Active and athletic, needs daily exercise."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Requires high daily exercise including running and active play."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Quick learner but can be independent; best with consistent training."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Medium-length coat, requires regular brushing."
+      },
+      {
+        "trait": "frequentBarker",
+        "explanation": "Vocal, especially when hunting or excited."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Needs shelter in cold or wet weather."
+      },
+      {
+        "trait": "goodHeatTolerance",
+        "explanation": "Handles heat well with water and shade."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds moderately, more in spring and fall."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Alert and protective, will sound alarm if needed."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Positive rewards",
+        "Consistency",
+        "Outdoor activities"
+      ],
+      "commonChallenges": [
+        "May be stubborn",
+        "High prey drive"
+      ],
+      "specialConsiderations": "Best with access to outdoor space and active owners.",
+      "breedSpecificTips": [
+        "Use games and scent work in training"
+      ]
+    },
+    "matchTerms": [
+      "bulgarski barak",
+      "bulgarian barak",
+      "barak"
+    ]
+  },
+  {
+    "id": "9a17f16b-3e7d-4d4a-9b7b-2b3e2f8a4eac",
+    "breedName": "Labrador Retriever",
+    "group": "Sporting",
+    "size": "large",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Labradors are famously gentle, patient, and playful with children, making them exceptional family dogs."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally friendly with other dogs and pets, especially if socialized early."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Very sociable and outgoing, usually warms up to new people quickly."
+      },
+      {
+        "trait": "highEnergy",
+        "explanation": "Requires plenty of daily exercise, such as walks, runs, and playtime."
+      },
+      {
+        "trait": "highExercise",
+        "explanation": "Needs vigorous daily exercise including running, swimming, and play to stay fit."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "Very intelligent and eager to please; responds well to positive reinforcement."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Short double coat requires regular brushing, sheds year-round."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "May bark to alert, but not known for excessive barking."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Thick coat provides some protection in cold weather."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can overheat in hot weather; always provide water and shade."
+      },
+      {
+        "trait": "heavyShedding",
+        "explanation": "Labradors shed heavily, especially in spring and fall."
+      },
+      {
+        "trait": "fairForApartments",
+        "explanation": "Can adapt to apartment life if exercised sufficiently, but prefers a yard."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Will alert to strangers but generally too friendly for serious guarding."
+      },
+      {
+        "trait": "highAllergenic",
+        "explanation": "Sheds heavily and produces dander; not recommended for allergy sufferers."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "10-15 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Retrieving games",
+        "Short, engaging sessions"
+      ],
+      "commonChallenges": [
+        "Can be excitable",
+        "May chew if bored",
+        "Can become distracted by scents"
+      ],
+      "specialConsiderations": "Channel energy into structured activities like fetch or swimming. Provide plenty of mental stimulation.",
+      "breedSpecificTips": [
+        "Incorporate retrieving into training",
+        "Use food rewards and toys",
+        "Practice impulse control from an early age"
+      ]
+    },
+    "matchTerms": [
+      "labrador retriever",
+      "lab",
+      "labradors",
+      "labrador",
+      "labs"
+    ]
+  },
+  {
+    "id": "e0419bca-9ea9-478c-ace7-4a1caa6e7647",
+    "breedName": "Bulldog",
+    "group": "Non-Sporting",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Bulldogs are patient, gentle, and form strong bonds with children, making them excellent family pets."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally friendly with other pets, especially if socialized early."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Bulldogs are sociable and approachable toward new people."
+      },
+      {
+        "trait": "lowEnergy",
+        "explanation": "Bulldogs are very low-energy and enjoy lounging more than vigorous activity. Short walks are usually enough."
+      },
+      {
+        "trait": "lowExercise",
+        "explanation": "Requires minimal exercise—short walks and playtime are usually enough."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "They can be stubborn but respond well to gentle, consistent training."
+      },
+      {
+        "trait": "lowGrooming",
+        "explanation": "Short coats require minimal grooming, but regular face cleaning is needed."
+      },
+      {
+        "trait": "quietLowBarker",
+        "explanation": "Not known for excessive barking; mostly quiet indoors."
+      },
+      {
+        "trait": "goodColdTolerance",
+        "explanation": "Sensitive to extreme cold; needs warmth during winter."
+      },
+      {
+        "trait": "poorHeatTolerance",
+        "explanation": "Prone to overheating due to short muzzle. Needs shade, water, and no heavy exercise in the heat."
+      },
+      {
+        "trait": "lowShedding",
+        "explanation": "Minimal shedding year-round."
+      },
+      {
+        "trait": "fairGuardDog",
+        "explanation": "Will alert to strangers, but more likely to greet than guard."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "5-10 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Short, gentle sessions"
+      ],
+      "commonChallenges": [
+        "Can be stubborn",
+        "May ignore commands if bored"
+      ],
+      "specialConsiderations": "Avoid strenuous activities and ensure they do not overheat.",
+      "breedSpecificTips": [
+        "Keep sessions upbeat and brief",
+        "Reward with praise and treats"
+      ]
+    },
+    "matchTerms": [
+      "bulldog",
+      "english bulldog",
+      "bulldogs"
+    ]
+  },
+  {
+    "id": "aee5b8b1-7e53-4c5e-91e3-68f6b8e7d8bb",
+    "breedName": "Basset Hound",
+    "group": "Hound",
+    "size": "medium",
+    "traits": [
+      {
+        "trait": "goodWithChildren",
+        "explanation": "Basset Hounds are calm, patient, and tolerant, making them good companions for children."
+      },
+      {
+        "trait": "goodWithOtherPets",
+        "explanation": "Generally sociable with other dogs and pets."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Usually friendly and relaxed around new people."
+      },
+      {
+        "trait": "lowEnergy",
+        "explanation": "Basset Hounds are low-energy dogs who enjoy lounging and short, leisurely walks."
+      },
+      {
+        "trait": "lowExercise",
+        "explanation": "Requires minimal exercise—short walks and gentle play suffice."
+      },
+      {
+        "trait": "moderateToTrain",
+        "explanation": "Can be stubborn; responds best to patient, positive training."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Short, dense coat requires weekly brushing; ears need regular cleaning."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "May bay or bark, especially if bored."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Does moderately well in cool climates with shelter."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can overheat if too active in hot weather."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds regularly throughout the year."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Will alert to visitors but not a deterrent."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander and may trigger allergies in sensitive individuals."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "5-10 minutes",
+      "bestMethods": [
+        "Food rewards",
+        "Gentle consistency"
+      ],
+      "commonChallenges": [
+        "Can be stubborn",
+        "May follow scents and wander"
+      ],
+      "specialConsiderations": "Monitor for obesity and keep ears clean.",
+      "breedSpecificTips": [
+        "Use treats and praise generously",
+        "Keep walks slow and manageable"
+      ]
+    },
+    "matchTerms": [
+      "basset hound",
+      "basset",
+      "basset hounds"
+    ]
+  },
+  {
+    "id": "cavalier-king-charles-uuid-001",
+    "breedName": "Cavalier King Charles Spaniel",
+    "group": "Toy",
+    "size": "small",
+    "traits": [
+        {
+            "trait": "goodWithChildren",
+            "explanation": "Cavaliers are exceptionally gentle, affectionate, and patient with children, making them ideal family companions."
+        },
+        {
+            "trait": "goodWithOtherPets",
+            "explanation": "Typically friendly and sociable with other dogs and pets."
+      },
+      {
+        "trait": "goodWithStrangers",
+        "explanation": "Extremely welcoming and affectionate towards new people."
+      },
+      {
+        "trait": "moderateEnergy",
+        "explanation": "Enjoys play and moderate activity but also content to relax with owners."
+      },
+      {
+        "trait": "moderateExercise",
+        "explanation": "Requires daily walks and play sessions to stay healthy and happy."
+      },
+      {
+        "trait": "easyToTrain",
+        "explanation": "Eager to please and intelligent, responds very well to positive reinforcement."
+      },
+      {
+        "trait": "moderateGrooming",
+        "explanation": "Long, silky coat requires regular brushing and occasional trimming."
+      },
+      {
+        "trait": "moderateBarker",
+        "explanation": "Will alert to visitors but not known for excessive barking."
+      },
+      {
+        "trait": "quietLowBarker",
+        "explanation": "Cavaliers are generally quiet indoors and not prone to nuisance barking. They are content to relax and remain calm, making them well-suited to peaceful households."
+      },
+      {
+        "trait": "fairColdTolerance",
+        "explanation": "Tolerates cool temperatures with protection but sensitive to prolonged cold."
+      },
+      {
+        "trait": "fairHeatTolerance",
+        "explanation": "Can be sensitive to heat; needs water and shade in hot weather."
+      },
+      {
+        "trait": "moderateShedding",
+        "explanation": "Sheds year-round with heavier shedding in spring and fall."
+      },
+      {
+        "trait": "goodGuardDog",
+        "explanation": "Will alert to visitors but is far too friendly to act as a deterrent."
+      },
+      {
+        "trait": "moderateAllergenic",
+        "explanation": "Produces some dander; may be tolerated by some people with mild allergies."
+      }
+    ],
+    "trainingRecommendations": {
+      "frequency": "Daily",
+      "sessionLength": "5-10 minutes",
+      "bestMethods": [
+        "Positive reinforcement",
+        "Short, engaging sessions",
+        "Gentle corrections"
+      ],
+      "commonChallenges": [
+        "May become distracted by interesting scents",
+        "Can become attached and experience separation anxiety"
+      ],
+      "specialConsiderations": "Sensitive, affectionate dogs; respond best to gentle handling and lots of praise.",
+      "breedSpecificTips": [
+        "Use treats and praise generously",
+        "Keep training sessions short and fun",
+        "Avoid harsh discipline; use redirection"
+      ]
+    },
+    "matchTerms": [
+      "cavalier king charles spaniel",
+      "cavalier",
+      "king charles spaniel",
+      "cavaliers",
+      "ckcs"
+    ]
+  }
+]

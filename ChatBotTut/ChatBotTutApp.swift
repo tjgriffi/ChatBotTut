@@ -25,8 +25,8 @@ struct ChatBotTutApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AvailabilityView()
         }
-        .modelContainer(sharedModelContainer)
+//        .modelContainer(sharedModelContainer)
     }
 }
