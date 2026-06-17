@@ -17,9 +17,12 @@ class ChatViewModel {
     var isResponding = false
     
     var partial: String.PartiallyGenerated?
+    var partialID: UUID?
+    
+    private var streamingTask: Task<(), Error>?
     
     private var session: LanguageModelSession
-    private let instructions = "Your are a dog specialist.  Your job is to give helpful advice to dog owners."
+    private let instructions = "Your are a dog specialist.  Your job is to only give helpful advice to dog owners."
     
     private var assistantMessage: ChatMessage?
     
@@ -37,30 +40,38 @@ class ChatViewModel {
         
         isResponding = true
         
-        messages.append(ChatMessage(sender: .user, content: userInput))
+        messages.append(ChatMessage(sender: .user, content: userInput/*, id: UUID()*/))
         let userInput = self.userInput
         self.userInput = ""
         
-        Task {
-            
-            let prompt = userInput
-            
+        streamingTask = Task {
+                        
             do {
                 
-                let stream = session.streamResponse(to: prompt)
+                let stream = session.streamResponse(to: userInput)
+                self.partialID = UUID()
                 
                 for try await partial in stream {
                     self.partial = partial.content
                 }
                 
-                messages.append(ChatMessage(sender: .assistant, content: partial ?? ""))
+                guard !Task.isCancelled else { return }
                 
-                self.partial = nil
-                self.isResponding = false
+                await MainActor.run {
+                    messages.append(ChatMessage(sender: .assistant,
+                                                content: partial ?? "",
+                                                id: partialID ?? UUID()))
+                    
+                    self.partial = nil
+                    self.partialID = nil
+                    self.isResponding = false
+                }
                 
             } catch {
                 print("error: \(error)")
-                self.isResponding = false
+                await MainActor.run {
+                    self.isResponding = false
+                }
             }
         }
     }
@@ -69,6 +80,13 @@ class ChatViewModel {
         messages = []
         userInput = ""
         isResponding = false
+        partial = nil
+        partialID = nil
+        
+        streamingTask?.cancel()
+        streamingTask = nil
+        
+        session = LanguageModelSession(instructions: instructions)
     }
 }
 

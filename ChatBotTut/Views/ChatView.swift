@@ -11,7 +11,8 @@ struct ChatView: View {
     
     let messages: [ChatMessage]
     let isLoading: Bool
-    let partial: String?
+    let partial: String.PartiallyGenerated?
+    let partialID: UUID?
     
     var body: some View {
         ScrollView {
@@ -21,13 +22,12 @@ struct ChatView: View {
                         .modifier(StreamingViewModifier(sender: message.sender))
                 }
                 
-                if isLoading {
-                    ProgressView()
-                }
-                
-                if let partial {
+                if let partial, let partialID {
                     StreamingResponseView(partial: partial)
-                        .modifier(StreamingViewModifier(sender: .assistant))
+                        .id(partialID)
+                } else if isLoading {
+                    // Only show progressview if we start responding but havent started streaming yet
+                    ProgressView()
                 }
                 
             }
@@ -42,8 +42,9 @@ struct StreamingResponseView: View {
     let partial: String.PartiallyGenerated
     var body: some View {
         MarkdownText(markdown: partial)
+            .modifier(StreamingViewModifier(sender: .assistant))
             .contentTransition(.opacity)
-            .animation(.easeInOut(duration: 2), value: partial)
+            .animation(.easeInOut(duration: 0.7), value: partial)
     }
 }
 
@@ -65,5 +66,6 @@ struct StreamingViewModifier: ViewModifier {
 #Preview {
     ChatView(messages: ChatMessage.examples,
              isLoading: false,
-             partial: "")
+             partial: nil,
+             partialID: nil)
 }

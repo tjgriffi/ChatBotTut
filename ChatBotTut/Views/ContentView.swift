@@ -21,7 +21,7 @@ struct ContentView: View {
                 } else {
                     ChatView(messages: viewModel.messages,
                              isLoading: viewModel.isResponding,
-                             partial: viewModel.partial)
+                             partial: viewModel.partial, partialID: viewModel.partialID)
                 }
                 Divider()
                 HStack {
